@@ -11,7 +11,7 @@ Fine-tuned [StyleTTS2](https://github.com/yl4579/StyleTTS2) for German text-to-s
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/StyleTTS2.git
+git clone https://github.com/80G5q1/StyleTTS2.git
 cd StyleTTS2
 
 conda create -n styletts2_de python=3.10 -y
@@ -48,7 +48,7 @@ mkdir -p Utils/PLBERT_multilingual
 ```bash
 mkdir -p Models/German_Thorsten
 # Download from:
-# https://huggingface.co/YOUR_USERNAME/styletts2-german-thorsten
+# https://huggingface.co/80G5q1/styletts2-german-thorsten
 ```
 
 ### 3. Inference
