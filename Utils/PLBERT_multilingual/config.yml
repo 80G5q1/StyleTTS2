@@ -1,0 +1,46 @@
+# =============================================================================
+# PL-BERT Config for Multilingual Checkpoint (German)
+# Source: papercup-ai/multilingual-pl-bert
+# =============================================================================
+# 
+# This config goes into Utils/PLBERT_multilingual/config.yml
+# alongside: step_1100000.t7, util.py, token_maps.pkl
+#
+# Download all files from:
+#   https://huggingface.co/papercup-ai/multilingual-pl-bert
+#
+# The multilingual PL-BERT uses bert-base-multilingual-cased tokenizer
+# instead of the English-only bert-base-uncased used in the default PL-BERT.
+# German is among the 14 supported languages.
+# =============================================================================
+
+log_dir: "Checkpoint_all_phonemes"
+mixed_precision: "fp16"
+data_folder: "wikipedia_20220301.en.processed"
+batch_size: 32
+save_interval: 20000
+log_interval: 10
+num_process: 1
+num_steps: 2000000
+
+dataset_params:
+  tokenizer: "bert-base-multilingual-cased"
+  token_separator: " "       # phoneme separator (space)
+  token_mask: "M"             # phoneme mask token
+  word_separator: 102         # token for word separator
+  token_maps: "token_maps.pkl"
+
+  max_mel_length: 512         # max phoneme length
+
+  word_mask_prob: 0.15
+  phoneme_mask_prob: 0.1
+  replace_prob: 0.2
+
+model_params:
+  vocab_size: 178
+  hidden_size: 768
+  num_attention_heads: 12
+  intermediate_size: 2048
+  max_position_embeddings: 512
+  num_hidden_layers: 12
+  dropout: 0.1

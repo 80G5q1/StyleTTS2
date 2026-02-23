@@ -1,17 +1,23 @@
-SoundFile
-torchaudio
-munch
-torch
-pydub
-pyyaml
-librosa
-nltk
-matplotlib
-accelerate
-transformers
-einops
-einops-exts
-tqdm
-typing
-typing-extensions
-git+https://github.com/resemble-ai/monotonic_align.git
+# StyleTTS2 German (Thorsten Voice) - Python 3.10
+# Install with: pip install -r requirements.txt --break-system-packages
+# Note: monotonic_align must be installed separately:
+#   pip install git+https://github.com/resemble-ai/monotonic_align.git
+
+accelerate==1.12.0
+einops==0.8.2
+einops-exts==0.0.4
+librosa==0.11.0
+matplotlib==3.10.8
+munch==4.0.0
+nltk==3.9.2
+numpy==2.2.6
+phonemizer==3.3.0
+pydub==0.25.1
+PyYAML==6.0.3
+scipy==1.15.3
+soundfile==0.13.1
+tensorboard==2.20.0
+torch==2.10.0
+torchaudio==2.10.0
+tqdm==4.67.3
+transformers==5.2.0
